@@ -37,6 +37,23 @@ function TopBar() {
     );
 }
 
+function FootBar() {
+  return (
+    <nav className='footer'>
+      <div className='footer-legal'>
+        <p class="footer-copyright">&copy; 2026 QUEST CODE. All rights reserved</p>
+        <a href='/termsandconditions.html' target='_blank' rel='noopener noreferrer' className="t-and-c">Terms and Conditions</a> {/*make the pages with terms and conditions and privacy policy */}
+        <a href='/privacypolicy.html' target='_blank' rel='noopener noreferrer' className="privacy">Privacy Policy</a>
+      </div>
+      <div className='footer-contact'>
+        <p>Contact info</p>
+        <a href='GIT_LINK'>Github</a>
+        <a href='LINKED_LINK'>LinkedIn</a>
+      </div>
+    </nav>
+  );
+}
+
 function PrivateRoute({ children}) {
     const { user, loading} = useAuth();
     if (loading) {
@@ -65,6 +82,7 @@ function AppRoutes() {
                     
                 </Routes>
             </main>
+            <FootBar />
         </div>
     );
 }

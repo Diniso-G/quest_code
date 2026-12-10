@@ -13,8 +13,8 @@ An LLM generates fresh challenges and grades submissions; XP, levels, streaks, a
 
 ### Backend
 ``` bash
-cd backenc
-python3- m venv venv && source venv/bin/activate
+cd backend
+python3- m venv venv && source venv/bin/activate || venv\Scripts\activate
 pip install -r requiremnets.txt
 cp .env
 uvicorn app.main:app --reload --port 8000
